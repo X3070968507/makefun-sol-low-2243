@@ -3,8 +3,8 @@
 from pathlib import Path
 
 ENTRY = (
-    "$57.42 is SOL's next-24h low: $60 keeps rejecting price after a "
-    "17% weekly slide, so sellers sweep the $58.68 low before buyers defend."
+    "$56.87 is SOL's next-24h low: the $62.23-to-$58.68 slide broke $60 "
+    "support on a 17% weekly drop, inviting one stop-run before bids return."
 )
 
 
